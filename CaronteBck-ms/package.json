@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@nestjs/microservices": "^11.1.9",
+    "dotenv": "^17.2.3",
+    "joi": "^18.0.1"
+  }
+}
